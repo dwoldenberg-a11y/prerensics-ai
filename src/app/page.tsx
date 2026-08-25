@@ -275,43 +275,33 @@ function KYP() {
 
 const CAPABILITIES = [
   {
-    title: "Multifactor authentication of product identity",
+    title: "Multifactor authentication with KYPit™",
     body:
-      "Under Prerensics™, VLX establishes product traceability through multifactor authentication — not one scan or certificate, but independent data and metadata relationships that corroborate one another: captured image, device, geolocation, timestamp, inspector identity, source document. Prerensics™ is the rule that authenticity must come from the relationships between those factors, never a single forgeable point. VLX is what enforces it.",
+      "KYPit™ validates every inspection against five independent signals — image validation, user identity, domain analytics, activity analytics, and IP analytics. Authenticity comes from the relationships between those signals and their metadata, not from any one of them, so a substituted photo or a spoofed location fails against the rest. This is how Prerensics™ detects tampering as it happens instead of discovering it in an audit.",
   },
   {
-    title: "Logic applied to your datasets",
+    title: "Inspections, validations, and field exams",
     body:
-      "Prerensics™ deployments apply configurable logic to product and supply chain process datasets to ascertain quality, origin, and product integrity. The methodology defines which conditions constitute risk; the VLX platform evaluates them automatically against data as it is captured, per product line, per site, per regulation.",
+      "Prerensics™ is delivered through VLX software for inspections, validations, verifications, and field exams. Inspectors capture photos, video, and voice notes with GPS tagging — on mobile, and offline where there is no signal. Evidence is verified at the point of capture, in the field, rather than reviewed after the fact.",
   },
   {
-    title: "A single view across every stage and location",
+    title: "Logic applied to your inspection data",
     body:
-      "Running Prerensics™ on VLX tracks products and services across multiple stages and multiple locations of the supply chain and resolves them into one continuous view — origin, processing, transit, receipt, exam. The methodology requires validation at every hop. The platform assembles those hops into a single record, in real time.",
+      "Templates carry conditional logic, scoring and flagging, calculated fields, and repeatable sections, so quality and integrity criteria are evaluated against data as it is captured. Prerensics™ defines which conditions constitute risk; the VLX platform enforces them on every inspection, every time.",
   },
   {
-    title: "Multi-stage authenticity, one report",
+    title: "One report, delivered automatically",
     body:
-      "Prerensics™ produces multi-stage authenticity datasets and combines them into a single report. Each stage contributes its own verified dataset; VLX consolidates them into one auditable document that can be issued to a buyer, an auditor, or a regulator.",
-  },
-  {
-    title: "Reporting on data captured throughout the supply chain",
-    body:
-      "Prerensics™ engagements on VLX generate reports from data captured across the supply chain — inspection results, exception logs, chain-of-custody records, quality findings — formatted for compliance filings, customer assurance, and internal review.",
-  },
-  {
-    title: "Inspections, validations, verifications, and field exams",
-    body:
-      "Prerensics™ is delivered through VLX software for inspections, validations, verifications, field exams, and supply chain operations — in the field and at the desk. Data accuracy is verified at the point of capture, and fraudulent activity from tampering is flagged: altered images, edited metadata, backdated entries, out-of-sequence records.",
+      "Captured evidence and KYPit™ validation results are combined into a single report — PDF, Excel, or Word — branded and delivered automatically on completion. One auditable document that can be issued to a buyer, an auditor, or a regulator.",
   },
 ];
 
 const DELIVERY = [
   "Enabled on VLX",
   "Browser and mobile",
-  "No installation",
+  "Works offline",
   "Subscription licensed",
-  "Configured per organization",
+  "REST API and integrations",
 ];
 
 function Platform() {
@@ -341,9 +331,9 @@ function Platform() {
           (Visualogyx, Inc.) built its platform to enforce — and it is delivered
           to customers as software, hosted and operated by VLX. Organizations
           enable Prerensics™ on their VLX workspace, and the platform&apos;s
-          traceability, authentication, and reporting services are configured to
-          run to the Prerensics™ standard. Nothing to install; licensed as a
-          subscription.
+          evidence capture, authentication, and reporting services are
+          configured to run to the Prerensics™ standard. Nothing to install;
+          licensed as a subscription.
         </p>
       </div>
 
