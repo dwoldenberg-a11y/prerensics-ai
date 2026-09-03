@@ -273,26 +273,36 @@ function KYP() {
   );
 }
 
-const CAPABILITIES = [
+const CAPABILITIES: {
+  title: string;
+  body: string;
+  fullWidth?: boolean;
+}[] = [
   {
     title: "Multifactor authentication with KYPit™",
     body:
-      "KYPit™ validates every inspection against five independent signals — image validation, user identity, domain analytics, activity analytics, and IP analytics. Authenticity comes from the relationships between those signals and their metadata, not from any one of them, so a substituted photo or a spoofed location fails against the rest. This is how Prerensics™ detects tampering as it happens instead of discovering it in an audit.",
+      "KYPit™ validates every inspection against five independent signals — image validation, user identity, domain analytics, activity analytics, and IP analytics. Authenticity is established by the relationships between those signals and their metadata, not by any one of them, so a substituted photo or a spoofed location fails against the rest. This is how Prerensics™ verifies data accuracy and detects fraudulent activity from tampering as it happens, instead of discovering it in an audit.",
   },
   {
-    title: "Inspections, validations, and field exams",
+    title: "Inspections, validations, verifications, and field exams",
     body:
-      "Prerensics™ is delivered through VLX software for inspections, validations, verifications, and field exams. Inspectors capture photos, video, and voice notes with GPS tagging — on mobile, and offline where there is no signal. Evidence is verified at the point of capture, in the field, rather than reviewed after the fact.",
+      "Prerensics™ is delivered through VLX software for inspections, validations, verifications, field exams, and supply chain operations. Inspectors capture photos, video, and voice notes with GPS tagging — on mobile, and offline where there is no signal. Data accuracy is verified at the point of capture, in the field, rather than reviewed after the fact.",
   },
   {
-    title: "Logic applied to your inspection data",
+    title: "Logic applied to your datasets",
     body:
-      "Templates carry conditional logic, scoring and flagging, calculated fields, and repeatable sections, so quality and integrity criteria are evaluated against data as it is captured. Prerensics™ defines which conditions constitute risk; the VLX platform enforces them on every inspection, every time.",
+      "Prerensics™ applies logic to product and supply chain process datasets to ascertain quality, origin, and product integrity. Templates carry conditional logic, scoring and flagging, calculated fields, and repeatable sections, so those criteria are evaluated against data as it is captured. Prerensics™ defines which conditions constitute risk; the VLX platform enforces them on every inspection, every time.",
   },
   {
-    title: "One report, delivered automatically",
+    title: "Multi-stage authenticity, combined into one report",
     body:
-      "Captured evidence and KYPit™ validation results are combined into a single report — PDF, Excel, or Word — branded and delivered automatically on completion. One auditable document that can be issued to a buyer, an auditor, or a regulator.",
+      "Each stage of a supply chain process produces its own authenticity dataset — the evidence captured there, and the KYPit™ validation results that corroborate it. Prerensics™ powers those multi-stage datasets and combines them into a single report, so authenticity is assessed across the whole process rather than one checkpoint at a time.",
+  },
+  {
+    title: "Reports about data captured throughout the supply chain",
+    body:
+      "The VLX report engine turns data captured across the supply chain — inspection results, flagged exceptions, validation signals, and quality findings — into reports in PDF, Excel, or Word, branded and delivered automatically on completion. One auditable document that can be issued to a buyer, an auditor, or a regulator.",
+    fullWidth: true,
   },
 ];
 
@@ -341,7 +351,9 @@ function Platform() {
         {CAPABILITIES.map((c, i) => (
           <article
             key={c.title}
-            className="rounded-2xl border border-[var(--color-border)] bg-[var(--color-bg-card)]/50 p-7 hover:border-[var(--color-border-hover)] transition"
+            className={`rounded-2xl border border-[var(--color-border)] bg-[var(--color-bg-card)]/50 p-7 hover:border-[var(--color-border-hover)] transition ${
+              c.fullWidth ? "md:col-span-2" : ""
+            }`}
           >
             <div className="text-2xl font-mono text-[var(--color-accent)]/70">
               {String(i + 1).padStart(2, "0")}
